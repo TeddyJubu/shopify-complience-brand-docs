@@ -14,6 +14,7 @@ import BrandProfile from "./pages/BrandProfile";
 import Documents from "./pages/Documents";
 import ConsentCenter from "./pages/ConsentCenter";
 import PrivacyRequests from "./pages/PrivacyRequests";
+import ComplianceFindings from "./pages/ComplianceFindings";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -57,6 +58,7 @@ function AppRoutes() {
       <Route path="/documents" element={<Documents />} />
       <Route path="/consent" element={<ConsentCenter />} />
       <Route path="/requests" element={<PrivacyRequests />} />
+      <Route path="/compliance" element={<ComplianceFindings />} />
       <Route path="/onboarding" element={<Onboarding />} />
       <Route path="/" element={<Navigate to="/dashboard" replace />} />
       <Route path="*" element={<NotFound />} />

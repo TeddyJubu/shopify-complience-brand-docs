@@ -14,6 +14,7 @@ const navItems = [
   { label: 'Brand Profile', icon: Palette, href: '/brand' },
   { label: 'Legal Documents', icon: FileText, href: '/documents' },
   { label: 'Consent Center', icon: Cookie, href: '/consent' },
+  { label: 'Compliance', icon: Shield, href: '/compliance' },
   { label: 'Privacy Requests', icon: MessageSquare, href: '/requests' },
 ];
 
